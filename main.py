@@ -11,6 +11,11 @@ punchline "at 3 a.m." bukan citra/kejutan, dan repetisi "tidak ada
 orang" mudah ditebak. Di bawah cut final heat TOP 500 pula (#581),
 jadi bertahan = tersingkir pasti.
 
+Fixer edit (v2, 26 Nov): entry.txt ditulis TANPA newline akhir agar
+panjang tepat 117 char sesuai hitungan reviser; fungsi build_entry
+dipisah dari main() supaya test-run bisa memverifikasi isi tanpa
+menulis file. Teks entri TIDAK berubah di edit ini.
+
 Formula pemenang (terverifikasi): pengakuan orang pertama yang
 memalukan + detail fisik spesifik + punchline berupa citra di kata
 terakhir. Pemenang Laugh #1: orang tua sembunyi di pantry makan
