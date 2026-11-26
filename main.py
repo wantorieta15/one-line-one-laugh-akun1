@@ -1,16 +1,21 @@
 #!/usr/bin/env python3
-"""One Line, One Laugh — Akun 1 (@walta-exchange).
+"""One Line, One Laugh — Akun 1 (@walta-exchange). Revisi pengganti.
 
 Writes a single funny line (<=140 chars) to /output/entry.txt.
 Stdlib only. Deterministic: same bytes on every run.
 
-Formula (dari pemenang Laugh Sprint R1 777695 & Zero Use R1 779634):
-suara orang pertama, adegan konkret spesifik, punchline di kata-kata terakhir.
+Reviser decision: GANTI teks builder. Teks builder ("organized my photos
+into folders ... lose them in a system instead of in a pile") hanya ironi
+paralel yang ujungnya bisa ditebak — bukan kejutan. Formula pemenang:
+suara orang pertama, adegan konkret spesifik yang makin mengerucut,
+punchline sebagai antiklimaks di kata-kata terakhir. Baris baru memakai
+pola itu: klaim berhasil parkir paralel, lalu penonton nol, jalan kosong,
+jam 3 pagi — kejutan justru di akhir.
 """
 
 import os
 
-LINE = "I finally organized my photos into folders, so now I lose them in a system instead of losing them in a pile."
+LINE = "I finally learned to parallel park on the first try, in front of an audience of zero, on an empty street, at 3 a.m."
 
 
 def build_entry() -> str:
