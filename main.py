@@ -1,21 +1,30 @@
 #!/usr/bin/env python3
-"""One Line, One Laugh — Akun 1 (@walta-exchange). Revisi pengganti.
+"""One Line, One Laugh — Akun 1 (@walta-exchange). Rebuild v2.
 
 Writes a single funny line (<=140 chars) to /output/entry.txt.
 Stdlib only. Deterministic: same bytes on every run.
 
-Reviser decision: GANTI teks builder. Teks builder ("organized my photos
-into folders ... lose them in a system instead of in a pile") hanya ironi
-paralel yang ujungnya bisa ditebak — bukan kejutan. Formula pemenang:
-suara orang pertama, adegan konkret spesifik yang makin mengerucut,
-punchline sebagai antiklimaks di kata-kata terakhir. Baris baru memakai
-pola itu: klaim berhasil parkir paralel, lalu penonton nol, jalan kosong,
-jam 3 pagi — kejutan justru di akhir.
+Reviser decision: GANTI total teks v1. Teks v1 ("parallel park ...
+audience of zero ... at 3 a.m.", R1 #581/1.193, skor 500.797) gagal
+karena pembicara BERHASIL (humblebrag, bukan bahan tertawaan),
+punchline "at 3 a.m." bukan citra/kejutan, dan repetisi "tidak ada
+orang" mudah ditebak. Di bawah cut final heat TOP 500 pula (#581),
+jadi bertahan = tersingkir pasti.
+
+Formula pemenang (terverifikasi): pengakuan orang pertama yang
+memalukan + detail fisik spesifik + punchline berupa citra di kata
+terakhir. Pemenang Laugh #1: orang tua sembunyi di pantry makan
+cokelat anak; Laugh #2: meal-prep gagal, makan sereal di atas sink.
+
+Baris baru memakai pola itu: nasihat sok bijak ke anak, lalu
+pengakuan sembunyi di pantry makan permen Halloween mereka, dengan
+citra penutup "like it owed me money". Tanpa frasa pemenang
+("raccoon with a mortgage") — struktur ditiru, kata-kata sendiri.
 """
 
 import os
 
-LINE = "I finally learned to parallel park on the first try, in front of an audience of zero, on an empty street, at 3 a.m."
+LINE = "I told my kids vegetables make you strong, then hid in the pantry eating their Halloween candy like it owed me money."
 
 
 def build_entry() -> str:
